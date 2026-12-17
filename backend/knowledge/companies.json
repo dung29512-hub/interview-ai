@@ -1,0 +1,302 @@
+[
+  {
+    "id": "sao-bien-tech",
+    "name": "Sao Biển Tech",
+    "type": "startup",
+    "region": "vn",
+    "location": "Hải Phòng",
+    "size": "25 nhân sự",
+    "industry": "EdTech – ứng dụng học tiếng Anh",
+    "about": "Startup giai đoạn gọi vốn vòng hạt giống, làm ứng dụng web và mobile giúp học sinh luyện nghe nói tiếng Anh.",
+    "culture": [
+      "Đội nhỏ, mỗi người kiêm nhiều việc",
+      "Ra tính năng mới mỗi 2 tuần",
+      "Được thử công nghệ mới"
+    ],
+    "requirements": "Đội nhỏ nên cần người tự học nhanh, chủ động hỏi khi vướng. Mùa thi cuối kỳ có thể phải làm thêm giờ. Ưu tiên ứng viên có sản phẩm cá nhân đã đưa lên mạng.",
+    "jobs": [
+      {
+        "position_id": "frontend",
+        "level": "fresher",
+        "title": "Frontend Developer (ReactJS) – Fresher",
+        "jd": "Sao Biển Tech tuyển Frontend Developer (ReactJS) – Fresher.\n- Xây dựng giao diện web học tiếng Anh bằng ReactJS, TypeScript\n- Làm việc với REST API, xử lý audio trên trình duyệt (phát, ghi âm)\n- Tối ưu giao diện cho điện thoại\n- Yêu cầu: nắm chắc JavaScript ES6+, React hooks, Git\n- Ưu tiên: có sản phẩm cá nhân đã deploy, biết Tailwind\n- Quyền lợi: thưởng theo dự án, được đào tạo 1 kèm 1"
+      },
+      {
+        "position_id": "mobile",
+        "level": "intern",
+        "title": "Mobile Developer (Flutter) – Intern",
+        "jd": "Sao Biển Tech tuyển thực tập sinh Mobile (Flutter).\n- Cùng team phát triển app luyện nói tiếng Anh trên Android/iOS\n- Làm màn hình theo thiết kế Figma, gọi API\n- Yêu cầu: biết lập trình hướng đối tượng, đã làm ít nhất 1 app nhỏ\n- Thực tập 3 tháng, có hỗ trợ và cơ hội lên chính thức"
+      }
+    ]
+  },
+  {
+    "id": "hai-dang-software",
+    "name": "Hải Đăng Software",
+    "type": "outsource",
+    "region": "vn",
+    "location": "Hà Nội",
+    "size": "600 nhân sự",
+    "industry": "Gia công phần mềm cho khách hàng Nhật Bản và Mỹ",
+    "about": "Công ty outsource lâu năm, làm dự án theo quy trình Scrum cho khách hàng nước ngoài, có văn phòng tại Tokyo.",
+    "culture": [
+      "Quy trình rõ ràng, review code chặt",
+      "Họp với khách hàng hằng tuần",
+      "Có lộ trình đào tạo kỹ sư cầu nối"
+    ],
+    "requirements": "Làm việc trực tiếp với khách hàng nước ngoài nên cần đọc hiểu tài liệu và viết email bằng tiếng Anh (tương đương TOEIC 550 trở lên). Có thể onsite Nhật Bản 3–6 tháng. Cam kết đúng deadline và báo cáo tiến độ hằng ngày.",
+    "jobs": [
+      {
+        "position_id": "backend",
+        "level": "fresher",
+        "title": "Backend Developer (Java/Spring hoặc Node.js) – Fresher",
+        "jd": "Hải Đăng Software tuyển Backend Developer – Fresher cho dự án khách hàng Nhật.\n- Phát triển REST API, làm việc với MySQL/PostgreSQL\n- Viết unit test, tham gia review code\n- Đọc tài liệu đặc tả bằng tiếng Anh, báo cáo tiến độ hằng ngày\n- Yêu cầu: nắm chắc OOP, SQL, HTTP; tiếng Anh đọc hiểu tốt (TOEIC 550+)\n- Ưu tiên: biết tiếng Nhật, Docker\n- Quyền lợi: phụ cấp ngoại ngữ, cơ hội onsite Nhật Bản"
+      },
+      {
+        "position_id": "tester",
+        "level": "fresher",
+        "title": "QA/Tester – Fresher",
+        "jd": "Hải Đăng Software tuyển QA/Tester – Fresher.\n- Viết test case, test plan theo đặc tả của khách hàng\n- Kiểm thử chức năng web và API (Postman), ghi nhận lỗi trên Jira\n- Yêu cầu: hiểu quy trình kiểm thử, kỹ thuật thiết kế test case; tiếng Anh đọc hiểu\n- Ưu tiên: biết SQL cơ bản, có chứng chỉ ISTQB Foundation"
+      }
+    ]
+  },
+  {
+    "id": "lotus-commerce",
+    "name": "Lotus Commerce",
+    "type": "product",
+    "region": "vn",
+    "location": "TP. Hồ Chí Minh",
+    "size": "150 nhân sự",
+    "industry": "Sàn thương mại điện tử cho cửa hàng thời trang",
+    "about": "Công ty làm sản phẩm riêng: nền tảng bán hàng online cho hơn 5.000 cửa hàng, hệ thống chịu tải lớn vào các đợt khuyến mãi.",
+    "culture": [
+      "Quan tâm trải nghiệm người dùng",
+      "Đo lường mọi tính năng bằng số liệu",
+      "Gắn bó lâu dài, có cổ phần cho nhân viên"
+    ],
+    "requirements": "Coi trọng chất lượng code và tư duy sản phẩm: hiểu vì sao làm tính năng, đo hiệu quả ra sao. Mong muốn ứng viên gắn bó ít nhất 2 năm. Các đợt sale lớn (11/11, 12/12) có trực hệ thống.",
+    "jobs": [
+      {
+        "position_id": "fullstack",
+        "level": "junior",
+        "title": "Fullstack Developer (React + Node.js) – Junior",
+        "jd": "Lotus Commerce tuyển Fullstack Developer – Junior.\n- Phát triển tính năng giỏ hàng, thanh toán, quản lý đơn (React + Node.js)\n- Thiết kế API, tối ưu truy vấn cơ sở dữ liệu và cache (Redis)\n- Đo lường tính năng bằng số liệu, phối hợp với Product Owner\n- Yêu cầu: tối thiểu 1 năm kinh nghiệm hoặc dự án thực tế tương đương; hiểu index, transaction\n- Ưu tiên: từng xử lý hệ thống tải cao, biết Docker"
+      },
+      {
+        "position_id": "frontend",
+        "level": "intern",
+        "title": "Frontend Developer – Intern",
+        "jd": "Lotus Commerce tuyển thực tập sinh Frontend.\n- Làm giao diện trang quản lý cửa hàng bằng React\n- Responsive, tối ưu tốc độ tải trang\n- Yêu cầu: HTML/CSS/JavaScript vững, đã học React\n- Thực tập có lương, mentor theo sát"
+      }
+    ]
+  },
+  {
+    "id": "cang-xanh-it",
+    "name": "Cảng Xanh IT",
+    "type": "general",
+    "region": "vn",
+    "location": "Hải Phòng",
+    "size": "80 nhân sự",
+    "industry": "Phần mềm quản lý kho bãi và vận tải biển",
+    "about": "Khối công nghệ của một doanh nghiệp logistics, xây dựng hệ thống quản lý container, kho bãi và xe vận tải.",
+    "culture": [
+      "Ổn định, làm giờ hành chính",
+      "Làm việc gần nghiệp vụ thực tế",
+      "Đào tạo nghiệp vụ logistics"
+    ],
+    "requirements": "Cần hiểu nghiệp vụ, chịu khó xuống kho tìm hiểu quy trình. Làm giờ hành chính, ít làm thêm giờ. Ưu tiên ứng viên ở Hải Phòng.",
+    "jobs": [
+      {
+        "position_id": "tester",
+        "level": "intern",
+        "title": "Tester – Intern",
+        "jd": "Cảng Xanh IT tuyển thực tập sinh Tester.\n- Kiểm thử phần mềm quản lý kho và container trên web, máy quét mã vạch\n- Viết test case theo nghiệp vụ, báo lỗi rõ ràng\n- Yêu cầu: cẩn thận, hiểu các loại kiểm thử cơ bản\n- Có đào tạo nghiệp vụ logistics"
+      },
+      {
+        "position_id": "devops",
+        "level": "junior",
+        "title": "DevOps Engineer – Junior",
+        "jd": "Cảng Xanh IT tuyển DevOps Engineer – Junior.\n- Vận hành máy chủ Linux, Docker, CI/CD cho các hệ thống nội bộ\n- Giám sát, sao lưu và khôi phục dữ liệu\n- Yêu cầu: Linux, Docker, Git, hiểu mạng cơ bản\n- Ưu tiên: biết Kubernetes, từng trực sự cố"
+      }
+    ]
+  },
+  {
+    "id": "northgate-digital",
+    "name": "Northgate Digital",
+    "type": "foreign",
+    "region": "foreign",
+    "location": "Singapore (remote team in Vietnam)",
+    "size": "300 employees",
+    "industry": "Banking web apps for Southeast Asian banks",
+    "about": "A Singapore-based product company with an engineering hub in Vietnam. The team works in English with colleagues in five countries.",
+    "culture": [
+      "English is the working language",
+      "Written communication and documentation",
+      "Flexible hours, results-oriented"
+    ],
+    "requirements": "All meetings, code reviews and documents are in English. Candidates should explain technical ideas clearly to colleagues abroad and ask questions proactively. Security and accessibility matter because the products are banking apps.",
+    "jobs": [
+      {
+        "position_id": "frontend",
+        "level": "fresher",
+        "title": "Frontend Engineer (React) – Fresher",
+        "jd": "Northgate Digital is hiring a Frontend Engineer (React) – Fresher.\n- Build banking web screens with React and TypeScript\n- Write unit tests and follow accessibility guidelines (WCAG)\n- Work with designers and backend engineers in English\n- Requirements: solid JavaScript, React hooks, Git; good spoken and written English\n- Nice to have: TypeScript, testing with Jest\n- Benefits: hybrid work, English-speaking international team"
+      },
+      {
+        "position_id": "backend",
+        "level": "junior",
+        "title": "Backend Engineer (Python) – Junior",
+        "jd": "Northgate Digital is hiring a Backend Engineer (Python) – Junior.\n- Build secure REST APIs with Python (FastAPI or Django)\n- Design database schemas, write tests, take part in code reviews\n- Requirements: 1+ year of experience or equivalent projects; understanding of authentication, SQL, HTTP\n- Communicate clearly in English with an international team"
+      }
+    ]
+  },
+  {
+    "id": "blueharbor-labs",
+    "name": "BlueHarbor Labs",
+    "type": "foreign",
+    "region": "foreign",
+    "location": "Melbourne, Australia (office in Da Nang)",
+    "size": "120 employees",
+    "industry": "Cloud platform for shipping and port operations",
+    "about": "An Australian software company building cloud tools for ports. The Vietnam team owns infrastructure and mobile apps.",
+    "culture": [
+      "Ownership: you build it, you run it",
+      "Blameless post-mortems",
+      "Learning budget for certifications"
+    ],
+    "requirements": "Daily stand-ups with the Australian team in English. Engineers join an on-call rotation after six months. Cloud certifications (AWS, Azure) are a plus.",
+    "jobs": [
+      {
+        "position_id": "devops",
+        "level": "fresher",
+        "title": "Junior DevOps Engineer",
+        "jd": "BlueHarbor Labs is hiring a Junior DevOps Engineer.\n- Maintain CI/CD pipelines and Docker-based deployments on AWS\n- Monitor services and help resolve incidents\n- Requirements: Linux, Docker, Git, basic networking; clear English communication\n- Nice to have: AWS certification, Terraform"
+      },
+      {
+        "position_id": "mobile",
+        "level": "fresher",
+        "title": "Mobile Developer (Flutter) – Fresher",
+        "jd": "BlueHarbor Labs is hiring a Mobile Developer (Flutter) – Fresher.\n- Build an app that port workers use to scan and track containers\n- Work offline-first and sync data when the network returns\n- Requirements: Dart/Flutter or another mobile framework, REST APIs, Git; good English"
+      }
+    ]
+  },
+  {
+    "id": "do-son-soft",
+    "name": "Đồ Sơn Soft",
+    "type": "general",
+    "region": "vn",
+    "location": "Hải Phòng",
+    "size": "80 nhân sự",
+    "industry": "Phần mềm quản lý cho cảng biển và logistics",
+    "about": "Công ty phần mềm địa phương, làm hệ thống quản lý kho bãi, container cho các doanh nghiệp cảng tại Hải Phòng.",
+    "culture": [
+      "Làm việc giờ hành chính, ít OT",
+      "Người hướng dẫn kèm 1–1 trong 3 tháng đầu",
+      "Thưởng theo quý"
+    ],
+    "requirements": "Ưu tiên ứng viên ở Hải Phòng, gắn bó lâu dài. Cần hiểu nghiệp vụ cơ bản khi làm phần mềm quản lý, chịu khó trao đổi với người dùng thực tế.",
+    "jobs": [
+      {
+        "position_id": "backend",
+        "level": "intern",
+        "title": "Backend Developer (Python) – Intern",
+        "jd": "Đồ Sơn Soft tuyển thực tập sinh Backend.\n- Viết API bằng Python (FastAPI) cho hệ thống quản lý kho bãi\n- Làm việc với SQL Server, viết truy vấn báo cáo\n- Yêu cầu: nắm OOP, SQL cơ bản, Git\n- Quyền lợi: phụ cấp thực tập, cơ hội lên chính thức"
+      },
+      {
+        "position_id": "tester",
+        "level": "intern",
+        "title": "Tester – Intern",
+        "jd": "Đồ Sơn Soft tuyển thực tập sinh kiểm thử.\n- Viết test case cho phần mềm quản lý container\n- Kiểm thử chức năng, ghi nhận lỗi\n- Yêu cầu: cẩn thận, hiểu quy trình kiểm thử cơ bản"
+      }
+    ]
+  },
+  {
+    "id": "bach-dang-digital",
+    "name": "Bạch Đằng Digital",
+    "type": "startup",
+    "region": "vn",
+    "location": "Hải Phòng",
+    "size": "18 nhân sự",
+    "industry": "Nền tảng đặt lịch dịch vụ (spa, thú cưng, phòng khám)",
+    "about": "Startup làm ứng dụng đặt lịch cho cửa hàng dịch vụ nhỏ, đã có 300 cửa hàng sử dụng.",
+    "culture": [
+      "Ra mắt tính năng mỗi tuần",
+      "Mỗi người phụ trách trọn một tính năng",
+      "Văn phòng gần trường Đại học Hải Phòng"
+    ],
+    "requirements": "Cần người tự học nhanh, chịu được thay đổi yêu cầu liên tục. Ưu tiên ứng viên có ứng dụng đã đưa lên Google Play hoặc web đã triển khai.",
+    "jobs": [
+      {
+        "position_id": "mobile",
+        "level": "fresher",
+        "title": "Android Developer (Kotlin/Java) – Fresher",
+        "jd": "Bạch Đằng Digital tuyển Android Developer – Fresher.\n- Phát triển ứng dụng đặt lịch cho khách hàng và chủ cửa hàng\n- Gọi API bằng Retrofit, lưu dữ liệu bằng Room\n- Yêu cầu: Kotlin hoặc Java, hiểu vòng đời Activity/Fragment\n- Ưu tiên: MVVM, Firebase"
+      },
+      {
+        "position_id": "fullstack",
+        "level": "intern",
+        "title": "Fullstack Developer – Intern",
+        "jd": "Bạch Đằng Digital tuyển thực tập Fullstack.\n- Làm trang quản trị cửa hàng bằng React và Node.js\n- Thiết kế bảng dữ liệu đặt lịch\n- Yêu cầu: JavaScript, React cơ bản, SQL cơ bản"
+      }
+    ]
+  },
+  {
+    "id": "vinh-bac-bo-tech",
+    "name": "Vịnh Bắc Bộ Tech",
+    "type": "product",
+    "region": "vn",
+    "location": "Hà Nội",
+    "size": "150 nhân sự",
+    "industry": "Ứng dụng du lịch và đặt tour",
+    "about": "Công ty sản phẩm làm ứng dụng đặt tour, homestay cho khách du lịch trong nước với hơn 1 triệu người dùng.",
+    "culture": [
+      "Quyết định dựa trên số liệu",
+      "Review code bắt buộc",
+      "Có ngân sách học tập hằng năm"
+    ],
+    "requirements": "Ưu tiên ứng viên quan tâm trải nghiệm người dùng, biết đo hiệu quả tính năng. Code phải có test trước khi merge.",
+    "jobs": [
+      {
+        "position_id": "frontend",
+        "level": "fresher",
+        "title": "Frontend Developer (React) – Fresher",
+        "jd": "Vịnh Bắc Bộ Tech tuyển Frontend Developer – Fresher.\n- Phát triển trang tìm kiếm và đặt tour bằng React, TypeScript\n- Tối ưu tốc độ tải trang trên điện thoại\n- Yêu cầu: JavaScript ES6+, React hooks, CSS responsive, Git\n- Ưu tiên: có kinh nghiệm đo hiệu năng (Lighthouse)"
+      },
+      {
+        "position_id": "devops",
+        "level": "fresher",
+        "title": "DevOps Engineer – Fresher",
+        "jd": "Vịnh Bắc Bộ Tech tuyển DevOps – Fresher.\n- Duy trì pipeline CI/CD, đóng gói Docker\n- Giám sát hệ thống, xử lý cảnh báo\n- Yêu cầu: Linux, Docker, mạng cơ bản"
+      }
+    ]
+  },
+  {
+    "id": "hoa-phuong-solutions",
+    "name": "Hoa Phượng Solutions",
+    "type": "outsource",
+    "region": "vn",
+    "location": "Hải Phòng",
+    "size": "300 nhân sự",
+    "industry": "Gia công phần mềm cho khách hàng Hàn Quốc",
+    "about": "Công ty outsource có văn phòng tại Hải Phòng và Seoul, chuyên làm hệ thống web cho doanh nghiệp sản xuất.",
+    "culture": [
+      "Quy trình Scrum, họp ngắn mỗi sáng",
+      "Đào tạo tiếng Hàn miễn phí",
+      "Đánh giá năng lực 6 tháng một lần"
+    ],
+    "requirements": "Cần tuân thủ quy trình và deadline, báo cáo tiến độ hằng ngày. Đọc hiểu tài liệu tiếng Anh; biết tiếng Hàn là lợi thế.",
+    "jobs": [
+      {
+        "position_id": "fullstack",
+        "level": "fresher",
+        "title": "Fullstack Developer (React, Spring Boot) – Fresher",
+        "jd": "Hoa Phượng Solutions tuyển Fullstack – Fresher.\n- Phát triển giao diện React và API Java Spring Boot\n- Làm việc với MySQL, viết tài liệu kỹ thuật\n- Yêu cầu: OOP, SQL, REST API, Git; đọc hiểu tiếng Anh\n- Ưu tiên: biết tiếng Hàn"
+      },
+      {
+        "position_id": "tester",
+        "level": "fresher",
+        "title": "QA/Tester – Fresher",
+        "jd": "Hoa Phượng Solutions tuyển Tester – Fresher.\n- Kiểm thử web và API, viết báo cáo lỗi\n- Yêu cầu: kỹ thuật thiết kế test case, Postman, SQL cơ bản"
+      }
+    ]
+  }
+]

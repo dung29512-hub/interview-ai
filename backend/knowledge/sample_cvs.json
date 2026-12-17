@@ -1,0 +1,127 @@
+[
+  {
+    "id": "frontend-good",
+    "title": "CV Frontend Fresher – bản tốt",
+    "position_id": "frontend",
+    "quality": "good",
+    "summary": "Dự án có số liệu cụ thể, kỹ năng nào cũng có minh chứng, có link GitHub và sản phẩm đã deploy.",
+    "text": "NGUYỄN MINH ANH – FRONTEND DEVELOPER (FRESHER)\nEmail: minhanh.dev@example.com · GitHub: github.com/minhanh-dev · Hải Phòng\n\nMỤC TIÊU\nTrở thành Frontend Developer xây dựng giao diện nhanh, dễ dùng; trong 2 năm làm chủ React và kiểm thử giao diện.\n\nHỌC VẤN\nĐại học Hải Phòng – Công nghệ thông tin (2022–2026), GPA 3.2/4\n\nKỸ NĂNG\n- JavaScript ES6+, TypeScript cơ bản, HTML/CSS, Tailwind\n- React (hooks, Context), React Router, gọi REST API bằng Axios\n- Git (branch, pull request), Figma, Chrome DevTools\n\nDỰ ÁN\n1. ShopNhanh – web bán quần áo (nhóm 3 người, 3 tháng) – vai trò: Frontend chính\n   - Làm giỏ hàng bằng Context API, trang sản phẩm có lọc và phân trang\n   - Giảm thời gian tải trang chủ từ 4,1s xuống 1,6s nhờ lazy load ảnh và tách code\n   - Demo: shopnhanh-demo.example.com · Mã nguồn: github.com/minhanh-dev/shopnhanh\n2. Lịch học – ứng dụng quản lý thời khoá biểu (cá nhân)\n   - React + localStorage, kéo thả sự kiện, 120 sinh viên trong khoa sử dụng\n\nKINH NGHIỆM\nThực tập Frontend – Công ty ABC (3 tháng): sửa 25 lỗi giao diện, viết 2 component dùng chung cho form\n\nNGOẠI NGỮ – CHỨNG CHỈ\nTiếng Anh: TOEIC 650 (đọc tài liệu kỹ thuật tốt)\nChứng chỉ: Meta Front-End Developer (Coursera, 2025)",
+    "notes": [
+      {
+        "type": "good",
+        "part": "Mục tiêu",
+        "note": "Ngắn, gắn với vị trí ứng tuyển, có mốc thời gian."
+      },
+      {
+        "type": "good",
+        "part": "Dự án ShopNhanh",
+        "note": "Ghi rõ vai trò, quy mô nhóm và kết quả đo được (4,1s xuống 1,6s). Tech Lead thường hỏi về cách đo và cách tối ưu ở phần này."
+      },
+      {
+        "type": "good",
+        "part": "Link demo và GitHub",
+        "note": "Nhà tuyển dụng kiểm chứng được ngay."
+      },
+      {
+        "type": "good",
+        "part": "Ngoại ngữ – chứng chỉ",
+        "note": "Có điểm số cụ thể thay vì ghi chung chung 'tiếng Anh khá'."
+      },
+      {
+        "type": "tip",
+        "part": "Kỹ năng",
+        "note": "Có thể thêm phần kiểm thử (Jest) nếu đã học, vì JD thường ưu tiên."
+      }
+    ]
+  },
+  {
+    "id": "frontend-weak",
+    "title": "CV Frontend Fresher – bản cần sửa",
+    "position_id": "frontend",
+    "quality": "weak",
+    "summary": "Liệt kê nhiều công nghệ nhưng không có minh chứng, dự án không có vai trò và kết quả.",
+    "text": "TRẦN VĂN BÌNH\nSĐT: 09xx xxx xxx\n\nMỤC TIÊU\nMong muốn được làm việc trong môi trường chuyên nghiệp, năng động để phát triển bản thân.\n\nKỸ NĂNG\nHTML, CSS, JavaScript, React, Vue, Angular, NodeJS, Java, C#, Python, PHP, MySQL, MongoDB, Docker, AWS, Photoshop\nKỹ năng mềm: làm việc nhóm, giao tiếp, chịu được áp lực\n\nDỰ ÁN\n- Website bán hàng\n- Website tin tức\n- App quản lý sinh viên\n\nSỞ THÍCH\nĐá bóng, nghe nhạc, chơi game",
+    "notes": [
+      {
+        "type": "bad",
+        "part": "Mục tiêu",
+        "note": "Câu chung chung, ai cũng viết được. Nên nêu vị trí và điều muốn đạt được."
+      },
+      {
+        "type": "bad",
+        "part": "Kỹ năng",
+        "note": "17 công nghệ nhưng không có dự án nào chứng minh. Tech Lead sẽ hỏi kiểm chứng và dễ lộ điểm yếu. Chỉ ghi những gì đã thực sự dùng."
+      },
+      {
+        "type": "bad",
+        "part": "Dự án",
+        "note": "Thiếu công nghệ, vai trò, quy mô, kết quả và link. Nên viết theo mẫu: làm gì, dùng gì, kết quả ra sao."
+      },
+      {
+        "type": "bad",
+        "part": "Thông tin liên hệ",
+        "note": "Thiếu email và GitHub."
+      },
+      {
+        "type": "bad",
+        "part": "Học vấn, ngoại ngữ",
+        "note": "Không có. Fresher nên ghi trường, ngành và trình độ ngoại ngữ."
+      }
+    ]
+  },
+  {
+    "id": "backend-good",
+    "title": "CV Backend Fresher – bản tốt",
+    "position_id": "backend",
+    "quality": "good",
+    "summary": "Thể hiện hiểu bản chất: thiết kế CSDL, xác thực, có kiểm thử và Docker.",
+    "text": "PHẠM QUỐC HUY – BACKEND DEVELOPER (FRESHER)\nEmail: huy.backend@example.com · GitHub: github.com/huy-be · Hà Nội\n\nHỌC VẤN\nĐại học Bách khoa – Kỹ thuật phần mềm (2022–2026), GPA 3.4/4\n\nKỸ NĂNG\n- Python (FastAPI), Node.js (Express)\n- MySQL, PostgreSQL: thiết kế bảng, index, transaction\n- JWT, phân quyền theo vai trò, băm mật khẩu bcrypt\n- Docker, docker-compose, Git, pytest\n\nDỰ ÁN\n1. BookingCare Mini – API đặt lịch khám (cá nhân, 2 tháng)\n   - Thiết kế 9 bảng, thêm index giúp truy vấn lịch trống từ 900ms xuống 60ms\n   - Xử lý đặt trùng lịch bằng transaction và khoá bản ghi\n   - 85% code được kiểm thử bằng pytest, chạy bằng docker-compose\n2. Chat realtime (nhóm 2 người) – vai trò: Backend\n   - WebSocket với Socket.IO, lưu tin nhắn MongoDB, phân trang theo thời gian\n\nNGOẠI NGỮ – CHỨNG CHỈ\nTiếng Anh: IELTS 6.0\nChứng chỉ: AWS Cloud Practitioner (2025)",
+    "notes": [
+      {
+        "type": "good",
+        "part": "Dự án BookingCare",
+        "note": "Có vấn đề thật (đặt trùng lịch) và cách giải quyết (transaction), đúng thứ Tech Lead muốn nghe."
+      },
+      {
+        "type": "good",
+        "part": "Số liệu",
+        "note": "900ms xuống 60ms, 85% coverage: cụ thể, dễ hỏi sâu."
+      },
+      {
+        "type": "good",
+        "part": "Chứng chỉ",
+        "note": "Chứng chỉ có liên quan vị trí, kèm năm."
+      },
+      {
+        "type": "tip",
+        "part": "Kinh nghiệm",
+        "note": "Nếu có thực tập hoặc làm freelance thì nên thêm mục Kinh nghiệm."
+      }
+    ]
+  },
+  {
+    "id": "tester-good",
+    "title": "CV Tester Intern – bản tốt",
+    "position_id": "tester",
+    "quality": "good",
+    "summary": "Intern chưa có kinh nghiệm đi làm nhưng thể hiện tư duy kiểm thử qua dự án học tập.",
+    "text": "LÊ THU HÀ – TESTER INTERN\nEmail: thuha.qa@example.com · Hải Phòng\n\nHỌC VẤN\nĐại học Hải Phòng – Công nghệ thông tin (2023–2027)\n\nKỸ NĂNG\n- Thiết kế test case: phân vùng tương đương, giá trị biên, bảng quyết định\n- Kiểm thử API bằng Postman, ghi lỗi trên Jira, SQL cơ bản để kiểm tra dữ liệu\n\nDỰ ÁN HỌC TẬP\n1. Kiểm thử web đặt vé xe (đồ án môn Kiểm thử phần mềm)\n   - Viết 74 test case cho chức năng đặt vé và thanh toán, phát hiện 11 lỗi (3 lỗi nghiêm trọng)\n   - Báo cáo lỗi có các bước tái hiện, ảnh chụp, mức độ ưu tiên\n2. Kiểm thử API ứng dụng ghi chú – viết collection Postman 30 request có kiểm tra tự động\n\nNGOẠI NGỮ – CHỨNG CHỈ\nTiếng Anh: TOEIC 600\nChứng chỉ: ISTQB Foundation Level (CTFL) – 2026",
+    "notes": [
+      {
+        "type": "good",
+        "part": "Kỹ năng",
+        "note": "Ghi đúng kỹ thuật thiết kế test case, không chỉ ghi 'biết test'."
+      },
+      {
+        "type": "good",
+        "part": "Dự án học tập",
+        "note": "Intern dùng đồ án môn học làm minh chứng là hợp lý, có số liệu lỗi phát hiện được."
+      },
+      {
+        "type": "good",
+        "part": "ISTQB",
+        "note": "Chứng chỉ chuẩn ngành kiểm thử, công ty outsource rất ưu tiên."
+      }
+    ]
+  }
+]

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "fe-lotus-pass",
+    "title": "Frontend Intern tại Lotus Commerce",
+    "company_id": "lotus-commerce",
+    "position": "Frontend Developer – Intern",
+    "level": "Intern",
+    "language": "vi",
+    "verdict": "Đạt",
+    "score": 8.1,
+    "summary": "Ứng viên trả lời có cấu trúc, luôn kèm ví dụ từ dự án thật và số liệu đo được.",
+    "highlights": [
+      "Phần giới thiệu ngắn, đi thẳng vào dự án liên quan vị trí",
+      "Giải thích được vì sao chọn giải pháp, không chỉ kể đã làm gì",
+      "Câu tình huống trả lời theo STAR, có kết quả",
+      "Hỏi ngược hội đồng một câu có chiều sâu về sản phẩm"
+    ],
+    "messages": [
+      {
+        "agent": "hr",
+        "content": "Chào em, chị là Mai, phụ trách nhân sự. Cảm ơn em đã tham gia buổi phỏng vấn hôm nay. Em giới thiệu ngắn về bản thân nhé."
+      },
+      {
+        "agent": "candidate",
+        "content": "Dạ em chào hội đồng. Em là Minh Anh, sinh viên năm cuối ngành Công nghệ thông tin. Em định hướng làm Frontend với React. Dự án em tâm đắc nhất là website bán quần áo ShopNhanh, em phụ trách phần giao diện và tối ưu hiệu năng trang.",
+        "note": "Giới thiệu dưới 1 phút: ngành học, định hướng, một dự án liên quan trực tiếp vị trí ứng tuyển."
+      },
+      {
+        "agent": "hr",
+        "content": "Vì sao em muốn thực tập ở một công ty làm sản phẩm thương mại điện tử như Lotus?"
+      },
+      {
+        "agent": "candidate",
+        "content": "Em thích việc mỗi thay đổi giao diện đều đo được bằng số liệu thật, ví dụ tỉ lệ thêm vào giỏ hàng. Khi làm ShopNhanh em mới chỉ đo tốc độ tải, nên em muốn học cách một đội sản phẩm đo hiệu quả tính năng.",
+        "note": "Gắn động lực với đặc điểm của công ty (product, đo bằng số liệu) thay vì nói chung chung."
+      },
+      {
+        "agent": "tech_lead",
+        "content": "Anh hỏi về ShopNhanh. Khi một trang web tải chậm, em sẽ tìm nguyên nhân và tối ưu theo những bước nào?"
+      },
+      {
+        "agent": "candidate",
+        "content": "Dạ, trước hết em đo bằng Lighthouse và tab Performance để biết chậm ở đâu: tài nguyên nặng, JavaScript lớn hay gọi API chậm. Với ShopNhanh nguyên nhân chính là ảnh, nên em chuyển ảnh sang định dạng WebP, tải ảnh theo kiểu lazy load và tách mã trang quản trị ra khỏi gói chính. Sau đó em đo lại để so sánh.",
+        "note": "Trả lời theo quy trình đo, tìm nguyên nhân, xử lý, kiểm chứng, có ví dụ từ dự án thật. Đây là dấu hiệu hiểu bản chất."
+      },
+      {
+        "agent": "tech_lead",
+        "content": "Nếu giỏ hàng dùng Context API bị render lại quá nhiều thì em xử lý thế nào?"
+      },
+      {
+        "agent": "candidate",
+        "content": "Em sẽ tách context: một context cho dữ liệu giỏ hàng, một cho các hàm cập nhật, để component chỉ cần hàm thì không render lại. Em dùng useMemo cho giá trị truyền vào Provider. Nếu giỏ hàng phức tạp hơn nữa em sẽ cân nhắc thư viện như Zustand.",
+        "note": "Nêu được nguyên nhân và hai mức giải pháp, có đánh đổi."
+      },
+      {
+        "agent": "manager",
+        "content": "Kể chị nghe một lần nhóm em bị trễ deadline. Em đã làm gì?"
+      },
+      {
+        "agent": "candidate",
+        "content": "Tuần trước buổi demo đồ án, phần thanh toán chưa xong. Em báo nhóm ngay hôm đó, đề xuất cắt chức năng mã giảm giá sang bản sau để tập trung luồng thanh toán chính. Em nhận thêm phần kiểm thử. Kết quả là nhóm demo đúng hạn, mã giảm giá làm xong tuần sau.",
+        "note": "Trả lời theo STAR: tình huống, nhiệm vụ, hành động, kết quả. Chủ động báo sớm và ưu tiên đúng."
+      },
+      {
+        "agent": "hr",
+        "content": "Em có câu hỏi nào cho hội đồng không?"
+      },
+      {
+        "agent": "candidate",
+        "content": "Dạ có ạ. Thực tập sinh Frontend ở Lotus có được tham gia đo hiệu quả một tính năng sau khi ra mắt không ạ?",
+        "note": "Câu hỏi ngược cho thấy ứng viên đã tìm hiểu công ty và muốn học đúng điều công ty mạnh."
+      },
+      {
+        "agent": "hr",
+        "content": "Câu hỏi rất hay. Cảm ơn em đã tham gia buổi phỏng vấn. Hội đồng sẽ gửi kết quả qua email cho em sớm."
+      }
+    ],
+    "candidate_voice": "candidate_f"
+  },
+  {
+    "id": "be-northgate-pass",
+    "title": "Backend Engineer at Northgate Digital",
+    "company_id": "northgate-digital",
+    "position": "Backend Engineer (Python) – Junior",
+    "level": "Junior",
+    "language": "en",
+    "verdict": "Đạt",
+    "score": 7.8,
+    "summary": "An English interview for a foreign company: clear, structured answers with trade-offs and security awareness.",
+    "highlights": [
+      "Short, confident self-introduction in English",
+      "Explains a real problem from the CV and how it was solved",
+      "Mentions security because the company builds banking apps",
+      "Admits what he does not know and explains how he would find out"
+    ],
+    "messages": [
+      {
+        "agent": "hr",
+        "content": "Hi, I'm Mai from HR. Thank you for joining us today. Could you briefly introduce yourself?"
+      },
+      {
+        "agent": "candidate",
+        "content": "Hi everyone, I'm Huy, a final-year software engineering student. I focus on backend development with Python and FastAPI. My main project is a booking API where I solved a double-booking problem with database transactions.",
+        "note": "Simple, clear English. Leads with the most relevant project."
+      },
+      {
+        "agent": "tech_lead",
+        "content": "Tell me more about the double-booking problem. What exactly happened and how did you fix it?"
+      },
+      {
+        "agent": "candidate",
+        "content": "Two users could book the same time slot at the same moment, because both requests checked availability before either saved. I wrapped the check and the insert in one transaction and locked the slot row with SELECT FOR UPDATE. I also added a unique constraint as a second safety net, and wrote a test that sends two requests at the same time.",
+        "note": "Explains the cause (race condition), the fix and how it was verified."
+      },
+      {
+        "agent": "tech_lead",
+        "content": "Our products are banking apps. How would you store user passwords and protect the API?"
+      },
+      {
+        "agent": "candidate",
+        "content": "Passwords should never be stored in plain text, so I hash them with bcrypt or Argon2 with a salt. For the API I use short-lived JWT access tokens, HTTPS only, rate limiting on the login endpoint, and role checks on every request. For a bank I would also ask about the company's security standards, because there are usually stricter rules.",
+        "note": "Connects the answer to the company context (banking) and asks about their standards."
+      },
+      {
+        "agent": "manager",
+        "content": "How do you handle a task when the requirements are unclear and the product owner is in another time zone?"
+      },
+      {
+        "agent": "candidate",
+        "content": "I write my questions down clearly in one message, with my assumptions, so the product owner can answer quickly when they are online. Meanwhile I start on the parts that are clear. If a decision blocks me, I raise it in the stand-up instead of waiting silently.",
+        "note": "Shows written communication skills, which the company lists as important."
+      },
+      {
+        "agent": "hr",
+        "content": "Do you have any questions for us?"
+      },
+      {
+        "agent": "candidate",
+        "content": "Yes. How does the team share knowledge between the Vietnam and Singapore offices?",
+        "note": "A relevant question about working in an international team."
+      },
+      {
+        "agent": "hr",
+        "content": "Thank you for your time today. We will send the result to your email soon."
+      }
+    ],
+    "candidate_voice": "candidate_m"
+  },
+  {
+    "id": "be-haidang-fail",
+    "title": "Backend Fresher tại Hải Đăng Software (chưa đạt – để rút kinh nghiệm)",
+    "company_id": "hai-dang-software",
+    "position": "Backend Developer – Fresher",
+    "level": "Fresher",
+    "language": "vi",
+    "verdict": "Không đạt",
+    "score": 5.2,
+    "summary": "Buổi mẫu chưa đạt: kỹ năng ghi trong CV không chứng minh được, câu tiếng Anh trả lời bằng tiếng Việt.",
+    "highlights": [
+      "Ghi Docker trong CV nhưng không giải thích được khi bị hỏi",
+      "Câu kiểm tra tiếng Anh trả lời bằng tiếng Việt nên bị giới hạn 3 điểm",
+      "Câu tình huống trả lời chung chung, không có ví dụ",
+      "Bài học: chỉ ghi kỹ năng đã thực sự dùng, luyện trước phần giới thiệu bằng tiếng Anh"
+    ],
+    "messages": [
+      {
+        "agent": "hr",
+        "content": "Chào em, em giới thiệu ngắn về bản thân nhé."
+      },
+      {
+        "agent": "candidate",
+        "content": "Dạ em là Bình, em học công nghệ thông tin, em biết nhiều ngôn ngữ lập trình và muốn làm Backend.",
+        "note": "Quá ngắn và chung chung: không có dự án, không có điểm nào để hội đồng hỏi sâu."
+      },
+      {
+        "agent": "hr",
+        "content": "Công ty làm việc với khách hàng nước ngoài, chị hỏi một câu bằng tiếng Anh nhé: Can you describe your latest project in English?"
+      },
+      {
+        "agent": "candidate",
+        "content": "Dạ em xin phép trả lời tiếng Việt ạ, dự án gần nhất của em là web bán hàng.",
+        "note": "Câu kiểm tra tiếng Anh mà trả lời bằng tiếng Việt, hệ thống giới hạn tối đa 3 điểm. Nên chuẩn bị sẵn 3–4 câu tiếng Anh về dự án của mình."
+      },
+      {
+        "agent": "tech_lead",
+        "content": "Trong CV em ghi Docker. Em dùng Docker trong dự án nào và Dockerfile của em gồm những gì?"
+      },
+      {
+        "agent": "candidate",
+        "content": "Dạ em có xem video về Docker nhưng chưa dùng trong dự án ạ.",
+        "note": "Thật thà là tốt, nhưng đây là kỹ năng thiếu minh chứng. Nếu chưa dùng thì không nên ghi vào CV hoặc ghi rõ là 'đang tìm hiểu'."
+      },
+      {
+        "agent": "manager",
+        "content": "Nếu khách hàng đổi yêu cầu sát ngày giao hàng thì em làm gì?"
+      },
+      {
+        "agent": "candidate",
+        "content": "Dạ em sẽ cố gắng làm cho xong ạ.",
+        "note": "Thiếu cách xử lý: nên nói sẽ đánh giá ảnh hưởng, báo trưởng nhóm, đề xuất ưu tiên hoặc dời phần không gấp."
+      },
+      {
+        "agent": "hr",
+        "content": "Cảm ơn em đã tham gia. Kết quả sẽ được gửi qua email cho em."
+      }
+    ],
+    "candidate_voice": "candidate_m"
+  }
+]

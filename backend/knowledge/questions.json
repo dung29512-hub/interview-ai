@@ -1,0 +1,1243 @@
+{
+ "version": 2,
+ "items": [
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Giới thiệu bản thân",
+   "q": "Em hãy giới thiệu ngắn về bản thân.",
+   "key_points": [
+    "Ngắn gọn 1-2 phút",
+    "Nêu kỹ năng và dự án liên quan JD",
+    "Kết bằng lý do phù hợp vị trí"
+   ],
+   "source": "GitHub: yangshun/tech-interview-handbook (behavioral)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Động lực ứng tuyển",
+   "q": "Vì sao em ứng tuyển vị trí này ở công ty mình?",
+   "key_points": [
+    "Đã tìm hiểu công ty/sản phẩm",
+    "Gắn với mục tiêu nghề nghiệp",
+    "Nêu điểm phù hợp cụ thể"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Mục tiêu nghề nghiệp",
+   "q": "Mục tiêu nghề nghiệp của em trong 2-3 năm tới là gì?",
+   "key_points": [
+    "Mục tiêu cụ thể, đo được",
+    "Phù hợp lộ trình của vị trí",
+    "Có kế hoạch học tập rõ"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Tự nhận thức",
+   "q": "Điểm yếu lớn nhất của em là gì và em đang khắc phục thế nào?",
+   "key_points": [
+    "Điểm yếu thật, không né tránh",
+    "Có hành động cải thiện cụ thể",
+    "Có kết quả hoặc tiến bộ"
+   ],
+   "source": "GitHub: yangshun/tech-interview-handbook (behavioral)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Khác biệt cá nhân",
+   "q": "Điều gì khiến em khác biệt so với các ứng viên khác?",
+   "key_points": [
+    "1-2 điểm mạnh riêng",
+    "Có dẫn chứng từ dự án/trải nghiệm",
+    "Liên hệ lợi ích cho team"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Trung thực",
+   "q": "Vì sao em ứng tuyển dù chưa đáp ứng 100% yêu cầu trong JD?",
+   "key_points": [
+    "Thừa nhận điểm còn thiếu",
+    "Nhấn mạnh phần đã phù hợp",
+    "Cam kết và kế hoạch bù đắp"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Kỳ vọng",
+   "q": "Mức lương mong muốn của em là bao nhiêu?",
+   "key_points": [
+    "Đã tìm hiểu mặt bằng thị trường",
+    "Đưa ra khoảng hợp lý",
+    "Thể hiện ưu tiên học hỏi, sẵn sàng trao đổi"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Gắn bó",
+   "q": "Nếu có công ty khác trả lương cao hơn thì em nghĩ sao?",
+   "key_points": [
+    "Không phủ nhận vai trò của lương",
+    "Ưu tiên môi trường học hỏi, lộ trình",
+    "Thể hiện cam kết"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Làm việc nhóm",
+   "q": "Kể về một lần em làm việc nhóm. Vai trò của em là gì và kết quả ra sao?",
+   "key_points": [
+    "Kể theo STAR",
+    "Vai trò rõ ràng của bản thân",
+    "Kết quả cụ thể, bài học"
+   ],
+   "source": "GitHub: yangshun/tech-interview-handbook (behavioral)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Thích nghi",
+   "q": "Kể về một lần em phải thích nghi nhanh với thay đổi lớn.",
+   "key_points": [
+    "Bối cảnh thay đổi cụ thể",
+    "Cách em điều chỉnh",
+    "Kết quả và bài học"
+   ],
+   "source": "GitHub: yangshun/tech-interview-handbook (behavioral)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Nhận phản hồi",
+   "q": "Kể về một lần em nhận góp ý tiêu cực. Em phản ứng thế nào?",
+   "key_points": [
+    "Thái độ cầu thị",
+    "Hành động cải thiện",
+    "Kết quả sau đó"
+   ],
+   "source": "GitHub: yangshun/tech-interview-handbook (behavioral)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Văn hoá",
+   "q": "Môi trường làm việc lý tưởng với em là như thế nào?",
+   "key_points": [
+    "Mô tả cụ thể",
+    "Liên hệ với văn hoá công ty",
+    "Không đòi hỏi phi thực tế"
+   ],
+   "source": "Blog tuyển dụng IT Việt Nam (ITviec, TopDev, Viblo)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Tình huống bị từ chối",
+   "q": "Nếu không được nhận vào vị trí này, em sẽ làm gì tiếp theo?",
+   "key_points": [
+    "Bình tĩnh, xin góp ý",
+    "Kế hoạch cải thiện",
+    "Giữ thiện chí với công ty"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Thái độ",
+   "q": "Theo em, thái độ hay trình độ quan trọng hơn? Vì sao?",
+   "key_points": [
+    "Lập luận cân bằng",
+    "Ví dụ bản thân",
+    "Liên hệ vị trí ứng tuyển"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "hr",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Học tập",
+   "q": "Gần đây em tự học được điều gì mới? Em học bằng cách nào?",
+   "key_points": [
+    "Chủ đề cụ thể",
+    "Phương pháp học",
+    "Ứng dụng vào việc gì"
+   ],
+   "source": "Blog tuyển dụng IT Việt Nam (ITviec, TopDev, Viblo)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Deadline",
+   "q": "Nếu em biết chắc mình sẽ trễ deadline 2 ngày, em làm gì?",
+   "key_points": [
+    "Báo sớm cho người quản lý",
+    "Nêu nguyên nhân và tiến độ thực",
+    "Đề xuất phương án: cắt phạm vi, xin hỗ trợ, mốc mới"
+   ],
+   "source": "GitHub: yangshun/tech-interview-handbook (behavioral)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Mâu thuẫn nhóm",
+   "q": "Em và một thành viên bất đồng về cách làm, em xử lý ra sao?",
+   "key_points": [
+    "Lắng nghe lý do của đối phương",
+    "Dựa trên dữ liệu, tiêu chí khách quan",
+    "Thống nhất hoặc nhờ leader quyết định"
+   ],
+   "source": "GitHub: yangshun/tech-interview-handbook (behavioral)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Thay đổi yêu cầu",
+   "q": "Khách hàng đổi yêu cầu sát ngày bàn giao, em sẽ làm gì?",
+   "key_points": [
+    "Làm rõ thay đổi",
+    "Đánh giá ảnh hưởng tới thời gian/chất lượng",
+    "Báo quản lý, thống nhất phạm vi trước khi làm"
+   ],
+   "source": "Blog tuyển dụng IT Việt Nam (ITviec, TopDev, Viblo)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Trách nhiệm",
+   "q": "Em phát hiện bug nghiêm trọng do chính mình gây ra trên môi trường thật, em xử lý thế nào?",
+   "key_points": [
+    "Báo ngay, không giấu",
+    "Khắc phục tạm thời giảm thiệt hại",
+    "Sửa gốc, rút kinh nghiệm, đề xuất phòng tránh"
+   ],
+   "source": "GitHub: yangshun/tech-interview-handbook (behavioral)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Ưu tiên công việc",
+   "q": "Cùng lúc có 3 việc gấp, em sắp xếp ưu tiên ra sao?",
+   "key_points": [
+    "Đánh giá mức quan trọng và khẩn cấp",
+    "Hỏi quản lý khi không chắc",
+    "Thông báo cho các bên bị ảnh hưởng"
+   ],
+   "source": "GitHub: yangshun/tech-interview-handbook (behavioral)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Đồng đội chậm việc",
+   "q": "Một thành viên thường xuyên không hoàn thành phần việc, em làm gì?",
+   "key_points": [
+    "Trao đổi riêng, tìm nguyên nhân",
+    "Hỗ trợ nếu có thể",
+    "Báo leader nếu ảnh hưởng tiến độ"
+   ],
+   "source": "GitHub: yangshun/tech-interview-handbook (behavioral)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Áp lực",
+   "q": "Leader góp ý code của em trước cả nhóm khá gay gắt, em phản ứng thế nào?",
+   "key_points": [
+    "Bình tĩnh tiếp thu",
+    "Hỏi rõ để hiểu",
+    "Sửa và trao đổi riêng nếu cần"
+   ],
+   "source": "GitHub: yangshun/tech-interview-handbook (behavioral)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Học nhanh",
+   "q": "Dự án cần một công nghệ mới em chưa biết và em có 3 ngày để làm quen. Em bắt đầu ra sao?",
+   "key_points": [
+    "Đọc tài liệu chính thức",
+    "Làm demo nhỏ",
+    "Dùng AI hỗ trợ có kiểm chứng, hỏi người có kinh nghiệm"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Yêu cầu mơ hồ",
+   "q": "Khách hàng đưa yêu cầu thực tế em chưa làm bao giờ, hạn 1 tuần. Em xử lý thế nào?",
+   "key_points": [
+    "Làm rõ yêu cầu",
+    "Chia nhỏ việc, ước lượng",
+    "Báo tiến độ sớm, nêu rủi ro"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "junior",
+   "competency": "Ước lượng",
+   "q": "Quản lý hỏi em một tính năng mất bao lâu nhưng em chưa chắc. Em trả lời thế nào?",
+   "key_points": [
+    "Không hứa bừa",
+    "Chia nhỏ để ước lượng, nêu giả định",
+    "Đưa khoảng thời gian và rủi ro"
+   ],
+   "source": "Blog tuyển dụng IT Việt Nam (ITviec, TopDev, Viblo)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Tăng ca",
+   "q": "Dự án cần tăng ca cuối tuần liên tục 1 tháng, em nghĩ sao?",
+   "key_points": [
+    "Thể hiện tinh thần trách nhiệm",
+    "Trao đổi thẳng thắn về giới hạn",
+    "Đề xuất cách làm hiệu quả hơn"
+   ],
+   "source": "Blog tuyển dụng IT Việt Nam (ITviec, TopDev, Viblo)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "junior",
+   "competency": "Chất lượng và tốc độ",
+   "q": "Bị ép giao nhanh nhưng em thấy code chưa đủ chất lượng. Em làm gì?",
+   "key_points": [
+    "Nêu rủi ro cụ thể",
+    "Đề xuất phương án: giao phần chắc chắn, ghi nợ kỹ thuật",
+    "Để người có thẩm quyền quyết định"
+   ],
+   "source": "GitHub: yangshun/tech-interview-handbook (behavioral)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Câu hỏi ngược",
+   "q": "Cuối buổi: em có câu hỏi nào cho anh chị không?",
+   "key_points": [
+    "Hỏi về công việc, quy trình, cách đánh giá",
+    "Hỏi cần chuẩn bị gì trước khi đi làm",
+    "Tránh chỉ hỏi về lương, nghỉ phép"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "manager",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Sự cố đêm",
+   "q": "Hệ thống lỗi lúc 11 giờ đêm, em là người phát hiện đầu tiên. Em làm gì?",
+   "key_points": [
+    "Đánh giá mức độ ảnh hưởng",
+    "Báo đúng người theo quy trình",
+    "Ghi lại diễn biến để phân tích sau"
+   ],
+   "source": "Blog tuyển dụng IT Việt Nam (ITviec, TopDev, Viblo)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Git và làm việc nhóm",
+   "q": "Em dùng Git như thế nào khi làm nhóm? Gặp conflict thì xử lý ra sao?",
+   "key_points": [
+    "Branch theo tính năng, pull request",
+    "Đọc hiểu conflict, giữ đúng thay đổi",
+    "Trao đổi với người liên quan, test lại"
+   ],
+   "source": "Blog tuyển dụng IT Việt Nam (ITviec, TopDev, Viblo)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Dự án",
+   "q": "Trong dự án của em, phần nào khó nhất và em giải quyết thế nào?",
+   "key_points": [
+    "Vấn đề cụ thể",
+    "Cách tìm hiểu và các phương án đã thử",
+    "Kết quả, bài học"
+   ],
+   "source": "Blog tuyển dụng IT Việt Nam (ITviec, TopDev, Viblo)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Debug",
+   "q": "Một chức năng chạy đúng trên máy em nhưng lỗi trên server. Em debug thế nào?",
+   "key_points": [
+    "So sánh môi trường: phiên bản, biến môi trường, dữ liệu",
+    "Đọc log, tái hiện lỗi",
+    "Khoanh vùng từng bước, kiểm chứng giả thuyết"
+   ],
+   "source": "Blog tuyển dụng IT Việt Nam (ITviec, TopDev, Viblo)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Ứng dụng AI",
+   "q": "Em dùng AI trong học và lập trình thế nào? Làm sao kiểm soát chất lượng code AI sinh ra?",
+   "key_points": [
+    "Dùng để tra cứu, gợi ý, viết test",
+    "Luôn đọc hiểu, chạy thử, review",
+    "Nhận thức rủi ro: sai, bảo mật, bản quyền"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Lựa chọn công nghệ",
+   "q": "Vì sao dự án của em chọn công nghệ đó? Có phương án nào khác không?",
+   "key_points": [
+    "Nêu tiêu chí lựa chọn",
+    "So sánh ít nhất 1 phương án khác",
+    "Đánh đổi: ưu và nhược"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Trung thực về kiến thức",
+   "q": "Nếu được hỏi về kiến thức em chưa tìm hiểu, em trả lời thế nào?",
+   "key_points": [
+    "Thành thật chưa biết",
+    "Liên hệ kiến thức gần nhất",
+    "Nêu cách sẽ tìm hiểu"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "*"
+   ],
+   "level": "fresher",
+   "competency": "Hiệu năng hệ thống",
+   "q": "Nếu số người dùng tăng gấp 10 lần, dự án của em sẽ gặp vấn đề gì và em tối ưu thế nào?",
+   "key_points": [
+    "Xác định điểm nghẽn bằng đo đạc",
+    "Cache, phân trang, index, tách tải",
+    "Ưu tiên giải pháp đơn giản trước"
+   ],
+   "source": "Khảo sát kinh nghiệm phỏng vấn (12 phản hồi)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "*"
+   ],
+   "level": "intern",
+   "competency": "Clean code",
+   "q": "Theo em, thế nào là code sạch? Cho ví dụ trong dự án của em.",
+   "key_points": [
+    "Đặt tên rõ nghĩa, hàm ngắn một nhiệm vụ",
+    "Tránh lặp code",
+    "Dễ đọc, dễ test"
+   ],
+   "source": "Blog tuyển dụng IT Việt Nam (ITviec, TopDev, Viblo)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "frontend",
+    "fullstack"
+   ],
+   "level": "intern",
+   "competency": "React: component, state, hooks",
+   "q": "Phân biệt state và props trong React.",
+   "key_points": [
+    "props truyền từ cha, chỉ đọc",
+    "state nội bộ component, thay đổi bằng setState",
+    "Thay đổi state gây render lại"
+   ],
+   "source": "GitHub: sudheerj/reactjs-interview-questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "frontend",
+    "fullstack"
+   ],
+   "level": "intern",
+   "competency": "React: component, state, hooks",
+   "q": "useEffect dùng để làm gì? Mảng dependency rỗng, có giá trị và không truyền khác nhau thế nào?",
+   "key_points": [
+    "Xử lý side effect: gọi API, subscription",
+    "[] chạy một lần sau lần render đầu",
+    "Có dependency: chạy khi giá trị đổi; không truyền: chạy sau mọi lần render",
+    "Hàm cleanup"
+   ],
+   "source": "GitHub: sudheerj/reactjs-interview-questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "frontend",
+    "fullstack"
+   ],
+   "level": "fresher",
+   "competency": "React: component, state, hooks",
+   "q": "Vì sao React cần key khi render danh sách? Dùng index làm key có vấn đề gì?",
+   "key_points": [
+    "key giúp React nhận diện phần tử khi so sánh",
+    "Index gây lỗi khi thêm, xoá, sắp xếp",
+    "Nên dùng id ổn định"
+   ],
+   "source": "GitHub: sudheerj/reactjs-interview-questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "frontend",
+    "fullstack"
+   ],
+   "level": "fresher",
+   "competency": "Tối ưu hiệu năng giao diện",
+   "q": "Khi nào component bị render lại không cần thiết và em tối ưu bằng cách nào?",
+   "key_points": [
+    "State/props của cha thay đổi kéo theo con",
+    "React.memo, useMemo, useCallback",
+    "Tách component, đo bằng React DevTools trước khi tối ưu"
+   ],
+   "source": "GitHub: sudheerj/reactjs-interview-questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "frontend",
+    "fullstack"
+   ],
+   "level": "fresher",
+   "competency": "React: component, state, hooks",
+   "q": "Em quản lý state toàn cục như thế nào? Khi nào dùng Context, khi nào dùng Redux?",
+   "key_points": [
+    "Context cho dữ liệu ít thay đổi",
+    "Redux/Zustand cho state phức tạp, nhiều cập nhật",
+    "Nhược điểm Context: render lại nhiều"
+   ],
+   "source": "GitHub: sudheerj/reactjs-interview-questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "frontend",
+    "fullstack"
+   ],
+   "level": "intern",
+   "competency": "JavaScript ES6+ và bất đồng bộ",
+   "q": "Phân biệt var, let và const.",
+   "key_points": [
+    "var phạm vi hàm, có hoisting",
+    "let/const phạm vi khối",
+    "const không gán lại nhưng object bên trong vẫn sửa được"
+   ],
+   "source": "GitHub: sudheerj/javascript-interview-questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "frontend",
+    "fullstack"
+   ],
+   "level": "intern",
+   "competency": "JavaScript ES6+ và bất đồng bộ",
+   "q": "Promise và async/await là gì? Xử lý lỗi khi gọi API thế nào?",
+   "key_points": [
+    "Promise đại diện kết quả tương lai",
+    "async/await viết bất đồng bộ như tuần tự",
+    "try/catch, kiểm tra status, hiển thị lỗi cho người dùng"
+   ],
+   "source": "GitHub: sudheerj/javascript-interview-questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "frontend",
+    "fullstack"
+   ],
+   "level": "fresher",
+   "competency": "JavaScript ES6+ và bất đồng bộ",
+   "q": "Event loop trong JavaScript hoạt động thế nào?",
+   "key_points": [
+    "JS đơn luồng, call stack",
+    "Web API xử lý tác vụ bất đồng bộ",
+    "Microtask (Promise) chạy trước macrotask (setTimeout)"
+   ],
+   "source": "GitHub: sudheerj/javascript-interview-questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "frontend",
+    "fullstack"
+   ],
+   "level": "intern",
+   "competency": "HTML/CSS và responsive",
+   "q": "Em làm giao diện responsive như thế nào?",
+   "key_points": [
+    "Mobile-first, media query",
+    "Flexbox, Grid, đơn vị tương đối",
+    "Kiểm tra trên nhiều kích thước màn hình"
+   ],
+   "source": "GitHub: h5bp/Front-end-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "frontend",
+    "fullstack"
+   ],
+   "level": "fresher",
+   "competency": "Gọi API và xử lý lỗi",
+   "q": "Luồng đăng nhập ở frontend: lưu token ở đâu và có rủi ro gì?",
+   "key_points": [
+    "localStorage dễ bị XSS đọc",
+    "Cookie httpOnly an toàn hơn, cần chống CSRF",
+    "Xử lý hết hạn token, đăng xuất"
+   ],
+   "source": "GitHub: h5bp/Front-end-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "frontend",
+    "fullstack"
+   ],
+   "level": "junior",
+   "competency": "Tối ưu hiệu năng giao diện",
+   "q": "Trang web tải chậm, em kiểm tra và tối ưu những gì?",
+   "key_points": [
+    "Đo bằng Lighthouse/DevTools",
+    "Giảm kích thước bundle, code splitting, lazy load",
+    "Tối ưu ảnh, cache, giảm request"
+   ],
+   "source": "GitHub: h5bp/Front-end-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "backend",
+    "fullstack"
+   ],
+   "level": "intern",
+   "competency": "HTTP và REST API",
+   "q": "REST API là gì? Phân biệt GET, POST, PUT, PATCH, DELETE.",
+   "key_points": [
+    "Tài nguyên định danh bằng URL",
+    "Ý nghĩa từng method",
+    "Mã trạng thái 200, 201, 400, 401, 404, 500"
+   ],
+   "source": "GitHub: arialdomartini/Back-End-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "backend",
+    "fullstack"
+   ],
+   "level": "intern",
+   "competency": "HTTP và REST API",
+   "q": "Phân biệt mã lỗi 401 và 403.",
+   "key_points": [
+    "401: chưa xác thực",
+    "403: đã xác thực nhưng không có quyền",
+    "Ví dụ cụ thể"
+   ],
+   "source": "GitHub: arialdomartini/Back-End-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "backend",
+    "fullstack"
+   ],
+   "level": "intern",
+   "competency": "Cơ sở dữ liệu, SQL, index",
+   "q": "Index trong cơ sở dữ liệu là gì? Khi nào không nên đánh index?",
+   "key_points": [
+    "Cấu trúc giúp tìm nhanh (B-tree)",
+    "Tăng tốc đọc, chậm ghi, tốn bộ nhớ",
+    "Không nên với bảng nhỏ hoặc cột ít giá trị khác nhau"
+   ],
+   "source": "GitHub: arialdomartini/Back-End-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "backend",
+    "fullstack"
+   ],
+   "level": "fresher",
+   "competency": "Cơ sở dữ liệu, SQL, index",
+   "q": "Transaction là gì? Giải thích ACID.",
+   "key_points": [
+    "Nhóm thao tác thực hiện trọn vẹn hoặc huỷ",
+    "Atomicity, Consistency, Isolation, Durability",
+    "Ví dụ chuyển tiền"
+   ],
+   "source": "GitHub: arialdomartini/Back-End-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "backend",
+    "fullstack"
+   ],
+   "level": "fresher",
+   "competency": "Cơ sở dữ liệu, SQL, index",
+   "q": "Vấn đề N+1 query là gì và khắc phục thế nào?",
+   "key_points": [
+    "Truy vấn lặp cho từng bản ghi con",
+    "JOIN hoặc eager loading",
+    "Phát hiện qua log truy vấn"
+   ],
+   "source": "GitHub: arialdomartini/Back-End-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "backend",
+    "fullstack"
+   ],
+   "level": "intern",
+   "competency": "Xác thực, phân quyền, bảo mật cơ bản",
+   "q": "JWT hoạt động thế nào? Ưu nhược điểm so với session?",
+   "key_points": [
+    "Header, payload, signature",
+    "Không lưu trạng thái phía server, dễ mở rộng",
+    "Khó thu hồi, cần thời hạn ngắn và refresh token"
+   ],
+   "source": "GitHub: arialdomartini/Back-End-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "backend",
+    "fullstack"
+   ],
+   "level": "fresher",
+   "competency": "Xác thực, phân quyền, bảo mật cơ bản",
+   "q": "SQL Injection là gì và phòng chống thế nào?",
+   "key_points": [
+    "Chèn câu lệnh qua dữ liệu đầu vào",
+    "Dùng truy vấn tham số hoá/ORM",
+    "Kiểm tra đầu vào, quyền tối thiểu"
+   ],
+   "source": "GitHub: arialdomartini/Back-End-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "backend",
+    "fullstack"
+   ],
+   "level": "intern",
+   "competency": "Xác thực, phân quyền, bảo mật cơ bản",
+   "q": "Em lưu mật khẩu người dùng như thế nào?",
+   "key_points": [
+    "Không lưu dạng rõ",
+    "Băm có salt: bcrypt, argon2, pbkdf2",
+    "Không dùng MD5/SHA1 thuần"
+   ],
+   "source": "GitHub: arialdomartini/Back-End-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "backend",
+    "fullstack"
+   ],
+   "level": "fresher",
+   "competency": "Hiệu năng và cache",
+   "q": "Khi nào nên dùng cache? Xử lý dữ liệu cache bị cũ thế nào?",
+   "key_points": [
+    "Dữ liệu đọc nhiều, ít thay đổi",
+    "TTL, xoá cache khi cập nhật",
+    "Redis/in-memory"
+   ],
+   "source": "GitHub: arialdomartini/Back-End-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "backend",
+    "fullstack"
+   ],
+   "level": "fresher",
+   "competency": "Xử lý lỗi và logging",
+   "q": "Em thiết kế xử lý lỗi và logging cho API thế nào?",
+   "key_points": [
+    "Mã lỗi và thông báo nhất quán",
+    "Không lộ thông tin nhạy cảm",
+    "Log có mức độ, mã định danh request"
+   ],
+   "source": "GitHub: arialdomartini/Back-End-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "backend",
+    "fullstack"
+   ],
+   "level": "junior",
+   "competency": "HTTP và REST API",
+   "q": "Thiết kế API phân trang cho danh sách 1 triệu bản ghi.",
+   "key_points": [
+    "Offset/limit và nhược điểm khi trang lớn",
+    "Cursor-based pagination",
+    "Index cột sắp xếp, giới hạn kích thước trang"
+   ],
+   "source": "GitHub: arialdomartini/Back-End-Developer-Interview-Questions"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "tester"
+   ],
+   "level": "intern",
+   "competency": "Quy trình và các loại kiểm thử",
+   "q": "Phân biệt kiểm thử hộp đen và hộp trắng.",
+   "key_points": [
+    "Hộp đen: dựa trên yêu cầu, không xem code",
+    "Hộp trắng: dựa trên cấu trúc code",
+    "Ví dụ mỗi loại"
+   ],
+   "source": "ISTQB Foundation Level (khái niệm kiểm thử)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "tester"
+   ],
+   "level": "intern",
+   "competency": "Quy trình và các loại kiểm thử",
+   "q": "Phân biệt smoke test, regression test và retest.",
+   "key_points": [
+    "Smoke: kiểm tra nhanh chức năng chính",
+    "Retest: kiểm tra lại lỗi đã sửa",
+    "Regression: đảm bảo sửa lỗi không làm hỏng chỗ khác"
+   ],
+   "source": "ISTQB Foundation Level (khái niệm kiểm thử)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "tester"
+   ],
+   "level": "intern",
+   "competency": "Thiết kế test case (phân vùng, giá trị biên)",
+   "q": "Viết test case cho ô nhập tuổi chỉ nhận từ 18 đến 60.",
+   "key_points": [
+    "Phân vùng hợp lệ, không hợp lệ",
+    "Giá trị biên 17, 18, 60, 61",
+    "Dữ liệu sai kiểu, để trống, số âm"
+   ],
+   "source": "ISTQB Foundation Level (khái niệm kiểm thử)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "tester"
+   ],
+   "level": "intern",
+   "competency": "Báo cáo bug",
+   "q": "Một báo cáo bug tốt cần những thông tin gì?",
+   "key_points": [
+    "Tiêu đề rõ, bước tái hiện",
+    "Kết quả mong đợi và thực tế",
+    "Môi trường, mức độ nghiêm trọng, ảnh chụp/log"
+   ],
+   "source": "ISTQB Foundation Level (khái niệm kiểm thử)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "tester"
+   ],
+   "level": "fresher",
+   "competency": "Báo cáo bug",
+   "q": "Phân biệt severity và priority. Cho ví dụ bug severity thấp nhưng priority cao.",
+   "key_points": [
+    "Severity: mức ảnh hưởng kỹ thuật",
+    "Priority: mức cần sửa sớm",
+    "Ví dụ: sai chính tả logo trang chủ"
+   ],
+   "source": "ISTQB Foundation Level (khái niệm kiểm thử)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "tester"
+   ],
+   "level": "fresher",
+   "competency": "Kiểm thử API (Postman)",
+   "q": "Em kiểm thử một API đăng nhập bằng Postman như thế nào?",
+   "key_points": [
+    "Trường hợp đúng, sai mật khẩu, thiếu trường",
+    "Kiểm tra status code, body, thời gian phản hồi",
+    "Kiểm tra bảo mật cơ bản: khoá sau nhiều lần sai"
+   ],
+   "source": "ISTQB Foundation Level (khái niệm kiểm thử)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "tester"
+   ],
+   "level": "intern",
+   "competency": "SQL cơ bản",
+   "q": "Viết câu SQL lấy 5 đơn hàng có tổng tiền lớn nhất.",
+   "key_points": [
+    "ORDER BY ... DESC",
+    "LIMIT 5 (hoặc TOP 5)",
+    "Hiểu dữ liệu để đối chiếu kết quả test"
+   ],
+   "source": "ISTQB Foundation Level (khái niệm kiểm thử)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "tester"
+   ],
+   "level": "fresher",
+   "competency": "Kiểm thử tự động",
+   "q": "Khi nào nên tự động hoá kiểm thử? Khi nào không?",
+   "key_points": [
+    "Test lặp lại nhiều, regression",
+    "Không nên với giao diện thay đổi liên tục hoặc test một lần",
+    "Chi phí bảo trì script"
+   ],
+   "source": "ISTQB Foundation Level (khái niệm kiểm thử)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "mobile"
+   ],
+   "level": "intern",
+   "competency": "Vòng đời Activity/Fragment",
+   "q": "Trình bày vòng đời của Activity.",
+   "key_points": [
+    "onCreate, onStart, onResume, onPause, onStop, onDestroy",
+    "Khi xoay màn hình Activity bị tạo lại",
+    "Lưu trạng thái bằng ViewModel/onSaveInstanceState"
+   ],
+   "source": "Android Developers – tài liệu chính thức (khái niệm)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "mobile"
+   ],
+   "level": "intern",
+   "competency": "Giao diện: RecyclerView hoặc Compose",
+   "q": "RecyclerView khác ListView thế nào? Vì sao hiệu năng tốt hơn?",
+   "key_points": [
+    "Tái sử dụng ViewHolder",
+    "LayoutManager linh hoạt",
+    "DiffUtil cập nhật hiệu quả"
+   ],
+   "source": "Android Developers – tài liệu chính thức (khái niệm)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "mobile"
+   ],
+   "level": "fresher",
+   "competency": "Gọi API và xử lý bất đồng bộ",
+   "q": "Vì sao không được gọi mạng trên main thread? Em xử lý bất đồng bộ bằng gì?",
+   "key_points": [
+    "Main thread xử lý giao diện, bị chặn gây ANR",
+    "Coroutine, Executor, Retrofit callback",
+    "Cập nhật giao diện lại trên main thread"
+   ],
+   "source": "Android Developers – tài liệu chính thức (khái niệm)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "mobile"
+   ],
+   "level": "intern",
+   "competency": "Lưu trữ dữ liệu (Room, SharedPreferences)",
+   "q": "Khi nào dùng SharedPreferences, khi nào dùng Room?",
+   "key_points": [
+    "SharedPreferences: cấu hình nhỏ dạng key-value",
+    "Room: dữ liệu có cấu trúc, truy vấn",
+    "Không lưu dữ liệu nhạy cảm dạng rõ"
+   ],
+   "source": "Android Developers – tài liệu chính thức (khái niệm)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "mobile"
+   ],
+   "level": "fresher",
+   "competency": "Kiến trúc MVVM",
+   "q": "MVVM là gì? ViewModel giải quyết vấn đề gì?",
+   "key_points": [
+    "Tách View, ViewModel, Model",
+    "ViewModel giữ dữ liệu qua thay đổi cấu hình",
+    "LiveData/StateFlow để quan sát dữ liệu"
+   ],
+   "source": "Android Developers – tài liệu chính thức (khái niệm)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "mobile"
+   ],
+   "level": "fresher",
+   "competency": "Hiệu năng và bộ nhớ",
+   "q": "Memory leak trên Android thường do đâu và phát hiện thế nào?",
+   "key_points": [
+    "Giữ tham chiếu Context/Activity lâu",
+    "Listener không huỷ đăng ký",
+    "LeakCanary, Android Profiler"
+   ],
+   "source": "Android Developers – tài liệu chính thức (khái niệm)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "mobile"
+   ],
+   "level": "intern",
+   "competency": "Giao diện: RecyclerView hoặc Compose",
+   "q": "Intent tường minh và Intent ngầm định khác nhau thế nào?",
+   "key_points": [
+    "Tường minh: chỉ rõ component đích",
+    "Ngầm định: hệ thống tìm ứng dụng phù hợp",
+    "Ví dụ mở trình duyệt, chia sẻ"
+   ],
+   "source": "Android Developers – tài liệu chính thức (khái niệm)"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "devops"
+   ],
+   "level": "intern",
+   "competency": "Docker và container",
+   "q": "Container khác máy ảo thế nào?",
+   "key_points": [
+    "Container dùng chung kernel, nhẹ, khởi động nhanh",
+    "VM có hệ điều hành riêng",
+    "Mức độ cô lập khác nhau"
+   ],
+   "source": "GitHub: bregman-arie/devops-exercises"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "devops"
+   ],
+   "level": "intern",
+   "competency": "Docker và container",
+   "q": "Giải thích các bước trong một Dockerfile cho ứng dụng web. Làm sao giảm kích thước image?",
+   "key_points": [
+    "FROM, WORKDIR, COPY, RUN, CMD",
+    "Image nền nhỏ, multi-stage build",
+    "Tận dụng cache layer, .dockerignore"
+   ],
+   "source": "GitHub: bregman-arie/devops-exercises"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "devops"
+   ],
+   "level": "intern",
+   "competency": "CI/CD",
+   "q": "CI/CD là gì? Một pipeline cơ bản gồm những bước nào?",
+   "key_points": [
+    "CI: tích hợp và kiểm thử tự động mỗi lần đẩy code",
+    "CD: triển khai tự động",
+    "Build, test, quét, deploy"
+   ],
+   "source": "GitHub: bregman-arie/devops-exercises"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "devops"
+   ],
+   "level": "intern",
+   "competency": "Mạng cơ bản: DNS, HTTP, port",
+   "q": "Khi gõ một địa chỉ web vào trình duyệt, điều gì xảy ra?",
+   "key_points": [
+    "Phân giải DNS",
+    "Kết nối TCP, TLS",
+    "Gửi HTTP request, nhận phản hồi, hiển thị"
+   ],
+   "source": "GitHub: bregman-arie/devops-exercises"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "devops"
+   ],
+   "level": "intern",
+   "competency": "Linux và shell",
+   "q": "Em kiểm tra một tiến trình đang chiếm nhiều CPU trên Linux thế nào?",
+   "key_points": [
+    "top/htop, ps",
+    "Xem log liên quan",
+    "Xử lý: tối ưu, khởi động lại, giới hạn tài nguyên"
+   ],
+   "source": "GitHub: bregman-arie/devops-exercises"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "devops"
+   ],
+   "level": "fresher",
+   "competency": "Giám sát và log",
+   "q": "Em thiết lập giám sát cho một ứng dụng web như thế nào?",
+   "key_points": [
+    "Chỉ số: CPU, RAM, độ trễ, tỉ lệ lỗi",
+    "Công cụ: Prometheus, Grafana, ELK",
+    "Cảnh báo theo ngưỡng"
+   ],
+   "source": "GitHub: bregman-arie/devops-exercises"
+  },
+  {
+   "agent": "tech_lead",
+   "positions": [
+    "devops"
+   ],
+   "level": "fresher",
+   "competency": "Cloud cơ bản",
+   "q": "Lưu thông tin bí mật (mật khẩu DB, API key) trong pipeline thế nào cho an toàn?",
+   "key_points": [
+    "Không commit vào Git",
+    "Dùng secret manager hoặc biến bí mật của CI",
+    "Phân quyền và xoay vòng khoá"
+   ],
+   "source": "GitHub: bregman-arie/devops-exercises"
+  }
+ ]
+}

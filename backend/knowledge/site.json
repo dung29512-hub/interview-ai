@@ -1,0 +1,317 @@
+{
+  "brand": "Interview Lab",
+  "logo_text": "IL",
+  "tagline": "Luyện phỏng vấn IT",
+  "theme": {
+    "ink": "#13294b",
+    "primary": "#1d4f91",
+    "stage": "#0a1527",
+    "bg": "#f3f5f8"
+  },
+  "agents": {
+    "hr": {
+      "name": "Chị Mai",
+      "full_name": "Trần Thị Mai",
+      "title": "HR"
+    },
+    "tech_lead": {
+      "name": "Anh Daniel",
+      "full_name": "Daniel Carter",
+      "title": "Tech Lead"
+    },
+    "manager": {
+      "name": "Chị Emily",
+      "full_name": "Emily Watson",
+      "title": "Manager"
+    }
+  },
+  "nav": {
+    "process": "Quy trình",
+    "panel": "Hội đồng",
+    "rules": "Cách chấm điểm",
+    "companies": "Loại công ty",
+    "faq": "Hỏi đáp",
+    "login": "Đăng nhập",
+    "register": "Tạo tài khoản",
+    "about": "Giới thiệu"
+  },
+  "blocks": [
+    {
+      "id": "hero",
+      "visible": true
+    },
+    {
+      "id": "about",
+      "visible": true
+    },
+    {
+      "id": "process",
+      "visible": true
+    },
+    {
+      "id": "panel",
+      "visible": true
+    },
+    {
+      "id": "rules",
+      "visible": true
+    },
+    {
+      "id": "companies",
+      "visible": true
+    },
+    {
+      "id": "faq",
+      "visible": true
+    },
+    {
+      "id": "cta",
+      "visible": true
+    }
+  ],
+  "hero": {
+    "title": "Tự tin trước mọi buổi phỏng vấn",
+    "lead": "Luyện tập với hội đồng tuyển dụng ba thành viên và nhận đánh giá chi tiết sau mỗi buổi.",
+    "cta_primary": "Bắt đầu luyện tập",
+    "cta_secondary": "Tìm hiểu thêm",
+    "live_label": "Đang phỏng vấn"
+  },
+  "dialogue": [
+    {
+      "agent": "hr",
+      "question": "Chào em. Cảm ơn em đã tham gia buổi phỏng vấn hôm nay. Em giới thiệu ngắn về bản thân nhé.",
+      "answer": "Dạ em chào anh chị. Em là Minh Anh, sinh viên năm cuối ngành Công nghệ thông tin, định hướng làm Frontend."
+    },
+    {
+      "agent": "tech_lead",
+      "question": "Em kể về dự án em tâm đắc nhất và vai trò của em trong dự án đó nhé.",
+      "answer": "Dạ, em làm website bán hàng cùng nhóm ba người. Em phụ trách giao diện bằng React và kết nối với API."
+    },
+    {
+      "agent": "manager",
+      "question": "Nếu nhóm có nguy cơ trễ deadline, em sẽ xử lý thế nào?",
+      "answer": "Em sẽ báo trưởng nhóm sớm, cùng nhóm chọn phần quan trọng làm trước và cập nhật tiến độ hằng ngày."
+    },
+    {
+      "agent": "hr",
+      "question": "Could you tell us briefly why you applied for this position?",
+      "answer": "I enjoy building user interfaces, and I want to grow in a professional product team."
+    }
+  ],
+  "process": {
+    "title": "Một buổi phỏng vấn diễn ra thế nào",
+    "steps": [
+      {
+        "when": "Trước buổi",
+        "title": "Chuẩn bị hồ sơ",
+        "text": "Tải CV lên và chọn JD: tự dán JD thật hoặc chọn một công ty trong thư viện. Hệ thống đọc CV, chỉ ra kỹ năng nào chưa có minh chứng."
+      },
+      {
+        "when": "Phút 0 đến 2",
+        "title": "Vào phòng và chào hội đồng",
+        "text": "Giao diện như một cuộc gọi video. Bạn bật mic chào hội đồng, sau đó giới thiệu bản thân trong 1 đến 2 phút."
+      },
+      {
+        "when": "Phút 2 đến 18",
+        "title": "Trả lời câu hỏi",
+        "text": "HR, Tech Lead và Manager lần lượt hỏi trong 15 đến 20 phút, dựa trên phần giới thiệu, CV, JD và yêu cầu của công ty. Câu nào trả lời chưa rõ sẽ được hỏi sâu thêm."
+      },
+      {
+        "when": "Sau buổi",
+        "title": "Hội đồng họp riêng",
+        "text": "Sau buổi phỏng vấn, mỗi thành viên chấm phần của mình và bỏ phiếu. Một giám khảo độc lập chấm lại mà không xem điểm lần đầu."
+      },
+      {
+        "when": "Vài giờ sau",
+        "title": "Nhận kết quả qua email",
+        "text": "Kết quả Đạt hoặc Chưa đạt được gửi sau một khoảng thời gian, kèm báo cáo chi tiết từng câu và câu trả lời gợi ý."
+      }
+    ]
+  },
+  "panel": {
+    "title": "Hội đồng phỏng vấn",
+    "subtitle": "Mỗi người phụ trách một nhóm tiêu chí riêng và chỉ chấm phần của mình.",
+    "roles": {
+      "hr": {
+        "assesses": "Giao tiếp, thái độ và động lực, mức độ phù hợp văn hoá",
+        "asks": "Động lực ứng tuyển, ngoại ngữ, chứng chỉ, tình huống làm việc nhóm, yêu cầu riêng của công ty."
+      },
+      "tech_lead": {
+        "assesses": "Kiến thức chuyên môn, kinh nghiệm dự án, tư duy kỹ thuật",
+        "asks": "Dự án trong CV, kỹ năng chưa có minh chứng, yêu cầu bắt buộc trong JD, tình huống debug, bài code ngắn."
+      },
+      "manager": {
+        "assesses": "Giải quyết vấn đề, làm việc nhóm, tinh thần trách nhiệm",
+        "asks": "Trễ deadline, mâu thuẫn trong nhóm, khách hàng đổi yêu cầu, ưu tiên công việc."
+      }
+    }
+  },
+  "rules": {
+    "title": "Cách hội đồng ra kết luận",
+    "subtitle": "Bài của bạn được chấm hai lần độc lập, giống cách chấm thi viết IELTS. Bạn chỉ đạt khi thoả cả bốn điều kiện bên dưới.",
+    "marking": [
+      {
+        "label": "Lần 1, hội đồng phỏng vấn",
+        "score": "7.2",
+        "note": "3 người chấm, bỏ phiếu"
+      },
+      {
+        "label": "Lần 2, giám khảo độc lập",
+        "score": "7.0",
+        "note": "Không xem điểm lần 1"
+      },
+      {
+        "label": "Lệch 0.2, trong mức cho phép 1.0",
+        "score": "7.1",
+        "note": "Điểm cuối là trung bình hai lần"
+      }
+    ],
+    "items": [
+      {
+        "rule": "Điểm tổng đạt ngưỡng theo cấp độ",
+        "detail": "Intern 6.0, Fresher 6.5, Junior 7.0 trên thang 10"
+      },
+      {
+        "rule": "Không có tiêu chí nào từ 3 điểm trở xuống",
+        "detail": "Một tiêu chí quá yếu là chưa đạt, dù điểm tổng cao"
+      },
+      {
+        "rule": "Ít nhất 2 trên 3 thành viên bỏ phiếu đạt",
+        "detail": "Khi phiếu không thống nhất, hội đồng tranh luận rồi bỏ phiếu lại"
+      },
+      {
+        "rule": "Hai lần chấm phải thống nhất",
+        "detail": "Lệch quá 1 điểm hoặc khác kết luận thì giám khảo trưởng phân xử"
+      }
+    ]
+  },
+  "companies": {
+    "title": "Mỗi loại công ty, một kiểu phỏng vấn",
+    "subtitle": "Cùng một câu trả lời có thể được chấm khác nhau tùy nơi bạn ứng tuyển. Chọn loại công ty khi tạo buổi phỏng vấn, hội đồng sẽ đổi cách hỏi và trọng số chấm cho đúng môi trường đó.",
+    "types": [
+      {
+        "id": "startup",
+        "name": "Startup",
+        "tagline": "Đội nhỏ, ra sản phẩm nhanh, mỗi người kiêm nhiều việc.",
+        "traits": [
+          "Tự học công nghệ mới trong vài ngày",
+          "Chịu được yêu cầu thay đổi liên tục",
+          "Có sản phẩm cá nhân đã đưa lên mạng là điểm cộng lớn"
+        ],
+        "agent": "manager",
+        "question": "Tuần sau phải ra mắt tính năng mới mà em chưa từng dùng công nghệ đó. Em bắt đầu từ đâu?"
+      },
+      {
+        "id": "outsource",
+        "name": "Outsourcing",
+        "tagline": "Làm dự án cho khách hàng nước ngoài theo quy trình chặt.",
+        "traits": [
+          "Đúng deadline, báo cáo tiến độ hằng ngày",
+          "Đọc hiểu tài liệu và viết email tiếng Anh",
+          "Tuân thủ quy trình review code, Scrum"
+        ],
+        "agent": "hr",
+        "question": "Khách hàng gửi email phàn nàn lỗi lúc 11 giờ đêm. Em phản hồi thế nào?"
+      },
+      {
+        "id": "product",
+        "name": "Product",
+        "tagline": "Tự làm sản phẩm của mình, đo hiệu quả bằng số liệu.",
+        "traits": [
+          "Chất lượng code và kiểm thử trước khi merge",
+          "Hiểu người dùng, đo tác động của tính năng",
+          "Gắn bó lâu dài với sản phẩm"
+        ],
+        "agent": "tech_lead",
+        "question": "Trang sản phẩm tải mất 4 giây. Em đo ở đâu trước và tối ưu theo thứ tự nào?"
+      },
+      {
+        "id": "general",
+        "name": "Doanh nghiệp CNTT",
+        "tagline": "Môi trường phổ biến, cân bằng giữa kỹ thuật và kỹ năng mềm.",
+        "traits": [
+          "Nền tảng kiến thức chắc",
+          "Làm việc nhóm, giao tiếp rõ ràng",
+          "Thái độ học hỏi, ổn định lâu dài"
+        ],
+        "agent": "tech_lead",
+        "question": "Em kể về một lỗi khó nhất từng gặp và cách em tìm ra nguyên nhân."
+      },
+      {
+        "id": "foreign",
+        "name": "Công ty nước ngoài",
+        "tagline": "Phỏng vấn, báo cáo và email kết quả hoàn toàn bằng tiếng Anh.",
+        "traits": [
+          "Chủ động trao đổi với đồng nghiệp quốc tế",
+          "Giao tiếp bằng văn bản rõ ràng",
+          "Quy trình chuẩn, làm việc đa văn hóa"
+        ],
+        "agent": "hr",
+        "question": "Tell me about a time you had to explain a technical problem to a non-technical person."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Hỏi đáp",
+    "items": [
+      {
+        "q": "Hội đồng có phải người thật không?",
+        "a": "Không. Ba thành viên là nhân vật mô phỏng. Câu hỏi và điểm số do hệ thống tạo ra theo bộ tiêu chí và luật chấm công khai ở trên, nên bạn xem lại được vì sao mình được điểm đó."
+      },
+      {
+        "q": "Có cần webcam không?",
+        "a": "Không bắt buộc. Nên có micro để trả lời bằng giọng nói; nếu không, bạn có thể gõ câu trả lời."
+      },
+      {
+        "q": "Công ty nước ngoài phỏng vấn thế nào?",
+        "a": "Toàn bộ buổi phỏng vấn, báo cáo và email kết quả bằng tiếng Anh. Với công ty Việt Nam có yêu cầu tiếng Anh, HR hỏi riêng một câu bằng tiếng Anh."
+      },
+      {
+        "q": "CV và ghi âm của tôi được lưu ra sao?",
+        "a": "Chỉ tài khoản của bạn xem được. Mật khẩu được mã hoá. Ghi âm buổi phỏng vấn tự xoá sau 30 ngày, CV và lịch sử bạn xoá được bất cứ lúc nào."
+      },
+      {
+        "q": "Có mất phí không?",
+        "a": "Không. Đây là hệ thống phục vụ học tập và luyện tập."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Sẵn sàng cho buổi phỏng vấn đầu tiên?",
+    "button": "Tạo tài khoản"
+  },
+  "footer": {
+    "left": "Interview Lab",
+    "right": "Đề tài thực tập, Khoa Công nghệ thông tin, Trường Đại học Hải Phòng, 2026"
+  },
+  "about": {
+    "title": "Về Interview Lab",
+    "text": "Interview Lab là hệ thống luyện phỏng vấn dành cho sinh viên và người mới đi làm ngành Công nghệ thông tin. Thay vì tự trả lời trước gương, bạn bước vào một buổi phỏng vấn có cấu trúc giống doanh nghiệp: có người hỏi về nhân sự, về chuyên môn và về cách làm việc, có thời gian giới hạn và có kết luận rõ ràng.\nMỗi câu trả lời được đối chiếu với đáp án tham chiếu từ các nguồn phỏng vấn uy tín, nên bạn biết chính xác mình còn thiếu ý nào và nên trả lời thế nào cho tốt hơn.",
+    "features": [
+      {
+        "title": "Hỏi theo CV và JD của bạn",
+        "text": "Câu hỏi bám vào dự án, kỹ năng, chứng chỉ trong CV và yêu cầu riêng của từng công ty."
+      },
+      {
+        "title": "Ba góc nhìn đánh giá",
+        "text": "HR, Tech Lead và Manager chấm theo nhóm tiêu chí riêng, giống hội đồng tuyển dụng thật."
+      },
+      {
+        "title": "Chấm hai lần độc lập",
+        "text": "Một giám khảo khác chấm lại mà không xem điểm lần đầu, lệch nhiều thì có người phân xử."
+      },
+      {
+        "title": "Báo cáo để tiến bộ",
+        "text": "Điểm từng câu, ý còn thiếu, câu trả lời gợi ý và biểu đồ tiến bộ qua các buổi."
+      }
+    ]
+  },
+  "auth": {
+    "title": "Luyện phỏng vấn trước khi phỏng vấn thật",
+    "points": [
+      "Hội đồng ba người hỏi theo CV và JD của bạn",
+      "Chấm điểm theo tiêu chí công khai, có câu trả lời gợi ý",
+      "Kết quả và báo cáo chi tiết gửi qua email"
+    ]
+  }
+}

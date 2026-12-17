@@ -1,0 +1,23 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic
+pypdf
+sqlalchemy
+pymysql
+cryptography
+langgraph
+langgraph-checkpoint-sqlite
+langchain-core
+langchain-google-genai
+chromadb
+edge-tts
+faster-whisper
+
+# SQL Server
+pyodbc
+
+# Tuỳ chọn, chỉ cài khi đổi LLM_PROVIDER:
+# langchain-openai
+# langchain-ollama

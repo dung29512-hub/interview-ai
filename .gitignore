@@ -1,0 +1,10 @@
+.env
+__pycache__/
+checkpoints.db
+chroma_db/
+dist/
+interview.db
+node_modules/
+outbox/
+storage/
+venv/

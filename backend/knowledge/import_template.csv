@@ -1,0 +1,2 @@
+agent,positions,level,competency,question,key_points,source
+tech_lead,"frontend,fullstack",fresher,"React: component, state, hooks",Phân biệt useMemo và useCallback.,useMemo ghi nhớ giá trị tính toán|useCallback ghi nhớ hàm|Chỉ dùng khi đo thấy cần tối ưu,Blog tuyển dụng IT Việt Nam (ITviec)
